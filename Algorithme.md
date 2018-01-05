@@ -13,4 +13,21 @@ afin qu’une machine (ordinateur, calculatrice, etc.) puisse l’exécuter rapi
 * (a) l’entrée des données
 * (b) le traitement des données
 * (c) la sortie des résultats
-
+### Autrement dit : initialisation, condition et test
+### Variable, affectation
+**Définition** : Lors de l’exécution d’un algorithme, on va avoir besoin de stocker des données, voire des
+résultats. Pour cela, on utilise des variables.
+On attribue un nom à chaque variable.
+### Remarque
+1. Une variable est comme une boîte, repérée par un nom, qui va contenir une information. Pour utiliser
+le contenu de cette boîte, il suffit de l’appeler par son nom.
+2. Dans l’écriture d’un algorithme, on prendra l’habitude de préciser des le départ le nom des variables
+utilisées en indiquant leur type (nombre, chaîne de caractère, liste, etc.). Cette étape est appelée
+déclaration des variables.
+### Exemple dans un langage de programmation
+```
+ var nom=String('Javascript');
+ var date=Number(1996);
+ var table=Array[];
+```
+Dans cette exemple on a initialisé les variables par leur nom, type et valeur
