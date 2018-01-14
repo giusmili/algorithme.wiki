@@ -60,3 +60,66 @@ mettre pièce
 		donner boisson
 ```
 Traduit en langage parlé peut être un peu robotisé l'exemple semble plus claire
+## La condition
+Une condition est une expression qui peut prendre l’une des deux valeurs suivantes vrai ou faux. On dit également que c’est une valeur de type “logique” ou “booléen”.
+Les principaux opérateurs de comparaison que vous rencontrerez sont les suivants :
+* ( = ) (affectation)
+* ( + ) (addition ou concaténation pour Javascript)
+* ( - ) ( soustraire)
+* ( += ) (ajouter)
+* ( -= ) (déduire)
+* ( ++ ) (incrémenter)
+* ( -- ) (décrémenter)
+* ( != ) (différent de)
+* ( == ) (strictement égale à la valeur)
+* ( === ) (strictement égale à la valeur et type)
+* ( > ) (supérieur)
+* ( < ) (inférieur)
+* ( >= ) (supérieur égale)
+* ( <= ) (inférieur égale)
+* ( && ) (ET expression logique)
+* ( || ) (OU expression logique)
+## Définition
+Un test est une instruction qui permet d’effectuer un traitement différent selon qu’une condition est vérifiée ou non
+## Première forme
+```
+ si condition alors
+  ...instructions
+ fin si
+```
+## Deuxième forme
+```
+ si condition alors
+...instructions 1
+sinon
+...instructions 2
+fin si
+```
+
+**Si la condition est vraie**, l’algorithme effectuera les “instructions 1” puis passera aux instructions situées après le “fin si”.
+**Si la condition est fausse**, l’algorithme effectuera les “instructions 2” puis passera aux instructions situées après le “fin si”.
+## Exemple
+```
+ variables
+...âge, prix : entier
+début algorithme
+...afficher "entrez votre âge :"
+...lire âge
+...si âge < 16 alors
+......afficher "vous bénéficiez du tarif réduit"
+......prix prend la valeur 10
+...sinon
+......afficher "vous ne bénéficiez pas du tarif réduit"
+......prix prend la valeur 16
+...fin si
+...afficher "vous devez payer", prix, "euros"
+fin algorithme
+
+```
+## Explication
+Si vous entrez 15 comme âge, vous obtiendrez le résultat suivant :
+_…Vous bénéficiez du tarif réduit_
+_…Vous devez payer 10 euros_
+Si vous entrez 16 comme âge, vous obtiendrez :
+_…Vous ne bénéficiez pas du tarif réduit_
+_…Vous devez payer 15 euros_
